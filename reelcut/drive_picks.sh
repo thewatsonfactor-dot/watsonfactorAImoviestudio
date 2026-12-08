@@ -12,10 +12,10 @@ TIPS="/Volumes/WATSON-DEV/CINEMATIC LIGHTING TIPS.mov"
 # Lighting series (blur fill keeps the whole room and the lamp in frame).
 # Cut points come from the video's captions: tip 1 0:00-0:31, tips 2+3 0:31-1:05, lights off 1:08-1:44.
 $RC vertical --input "$TIPS" --start 0  --duration 31 --fit blur \
-  --hook "Lighting tip 1: the key light" --end-text "Tip 2 Wednesday" \
+  --hook "Lighting tip 1: the key light" --end-text "Follow for tip 2" \
   --out "$OUT/lighting_tip1.mp4"
 $RC vertical --input "$TIPS" --start 31 --duration 34 --fit blur \
-  --hook "Lighting tip 2: rim light + practicals" --end-text "Saturday: watch each light turn off" \
+  --hook "Lighting tip 2: rim light + practicals" --end-text "Next: watch each light turn off" \
   --out "$OUT/lighting_tip2.mp4"
 $RC vertical --input "$TIPS" --start 68 --duration 36 --fit blur \
   --hook "Watch what each light does" --end-text "Follow for more lighting tips" \
